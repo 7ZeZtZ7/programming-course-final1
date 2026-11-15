@@ -307,15 +307,13 @@ sv3.them()
 os.system("cls") #clear màn hình
 while True:
     ans=input("[1]: Xem danh sach | [2]: Hoc sinh co diem cao nhat va thap nhat | [3]: Hoc sinh khong dat | [4]: Quan ly danh sach | [X]: Thoat | ")
+    os.system("cls")
     match ans:
         case "1":
-            os.system("cls")
             HocSinh.danhsach()
         case "2":
-            os.system("cls")
             HocSinh.topbot()
         case "3":
-            os.system("cls")
             HocSinh.khongdat()
         case "4":
             truythemxoasua()
